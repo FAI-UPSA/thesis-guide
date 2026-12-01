@@ -19,7 +19,7 @@ jobs:
       - run: bun install
       - id: pages
         if: github.event_name != 'pull_request'
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
       - uses: withastro/action@v6
         env:
           PAGES_ORIGIN: ${{ steps.pages.outputs.origin }}
